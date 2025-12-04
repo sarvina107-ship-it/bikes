@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+header {
+    background-image: url('./1.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 320px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.menu_item {
+    font-family: Open Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 12px;
+    width: 84;
+    height: 19;
+    color: white;
+}
+
+.menu_item:hover {
+    color: #F57520;
+}
+
+.icon_container {
+    display: flex;
+    align-items: center;
+    gap: 58px;
+}
+
+.showcase {
+    padding: 80px 320px;
+}
+
+.showcase>h1 {
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 96px;
+    color: white;
+    margin-bottom: 48px;
+}
+
+.showcase>p {
+    font-family: Open Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.showcase>button {
+    width: 180px;
+    height: 52px;
+    border-radius: 10px;
+    padding: 16px 45px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid white;
+    transition: 0.5s;
+}
+
+.showcase>button:hover {
+    background-color: #F57520;
+    border: 1px solid #F57520;
+    transition: 0.5s;
+}
+
+.section_first {
+    background-color: gray;
+    padding-top: 59px;
+    padding-bottom: 109px;
+}
+
+.section_first>h2 {
+    font-family: Open Sans;
+    width: 384px;
+    height: 56px;
+    color: black;
+    padding-left: 809px;
+}
+
+.card_container {
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 250px;
+    gap: 40px;
+    row-gap: 40px;
+}
+
+.card {
+    width: 400px;
+    height: 440px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.card:hover {
+    background-color: #F57520;
+}
+
+.card>img {
+    border-radius: 10px 10px 0 0;
+}
+
+.card>h3 {
+    font-family: Open Sans;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 16px;
+    color: white;
+    padding-top: 24px;
+    padding-left: 27px;
+}
+
+.card>h3:hover {
+    color: black;
+}
+
+.card>p {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    color: white;
+    padding-top: 50px;
+    padding-left: 27px;
+}
+
+.card>p:hover {
+    color: black;
+}
+
+.section_second {
+    background-color: #F57520;
+    padding-left: 100px;
+}
+
+.input_container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.title>h2 {
+    font-family: Open Sans;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 40px;
+    color: white;
+    padding-top: 59px;
+}
+
+.input {
+    padding-top: 92px;
+}
+
+.input_item_first {
+    width: 252px;
+    height: 46px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border: none;
+}
+
+.input_item_second {
+    width: 252px;
+    height: 46px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border: none;
+}
+
+.input_item_third {
+    width: 252px;
+    height: 46px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border: none;
+    margin-top: 8px;
+}
+
+.input_item_fourth {
+    width: 252px;
+    height: 46px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border: none;
+    margin-top: 8px;
+}
+
+.input_item_fivth {
+    width: 509px;
+    height: 150px;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-right: 16px;
+    padding-left: 16px;
+    padding-bottom: 100px;
+    border: none;
+    margin-top: 10px;
+}
+
+::placeholder {
+    color: #B3B3B3;
+}
+
+.input_btn {
+    width: 509px;
+    height: 52px;
+    border-radius: 10px;
+    padding: 16px 80px;
+    margin-top: 8px;
+    color: #F57520;
+    background-color: white;
+    border: 1px solid white;
+    transition: 0.5s;
+}
+
+.input_btn:hover {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    transition: 0.5s;
+}
+
+footer {
+    background-color: black;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 172px;
+}
+
+.logo_first {
+    padding-left: 100px;
+}
+
+.menu_first {
+    display: flex;
+    gap: 208px;
+    align-items: center;
+    padding-right: 100px;
+}
+
+.menu_item_first>b {
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    color: white;
+}
+
+.menu_item_first>p {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: white;
+    margin-top: 52px;
+}
